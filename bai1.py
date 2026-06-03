@@ -19,7 +19,7 @@ def calculate_final_price(quantity, price):
     vat = price_after_discount * 0.08
     final_total = price_after_discount + vat
     
-    print("-> Hóa đơn chi tiết:")
+    print("Hóa đơn chi tiết:")
     print(f"Số lượng: {quantity} | Đơn giá: ${price:.1f}")
     print(f"Tạm tính: ${subtotal:.1f}")
     print(f"Giảm giá (10%): ${discount:.1f}")
